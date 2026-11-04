@@ -14,9 +14,12 @@ CYMA-1 was installed this way on a real FM-1 on 2026-10-29:
 - v1.1.1, v1.1.2 and v1.1.3 went on later that day, as updates;
 - the install itself takes about 2 minutes, and the user sounds on the unit survived every update.
 
-**Tested on a real FM-1 so far:** the first install from stock V15 (section 3) and updates (section 4). **Going back
-to stock V15 (section 5) follows the platform's own tools, but we have not yet run it on a real unit.** We will test
-it on a second unit and update this page.
+**Tested on real FM-1s:**
+- the first install from stock V15 (section 3), on two units;
+- updates (section 4);
+- **going back to stock V15 (section 5.2), on a second unit on 2026-11-03.** That run took a full backup read twice
+  (identical), installed v1.1.3 from stock V15, then went back to V15 with section 5.2. The unit then reported
+  `FM-1_015` and ran stock V15 again.
 
 **V15 only.** CYMA-1 installs on an FM-1 running M-VAVE's **V15** firmware. M-VAVE released V16 on 2026-10-21, and
 its own updater now installs V16. V16 changed the bootloader and the flash layout, and no way back from V16 has been
